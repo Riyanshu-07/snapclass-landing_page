@@ -1,18 +1,35 @@
 # 🚀 SnapClass Landing Page
 
-A modern and responsive landing page for **SnapClass AI**, showcasing the platform and its core features with a clean user experience.
+A modern and responsive landing page for **SnapClass AI**, showcasing the platform and its core features with a clean and intuitive user experience.
+
+## 📸 Preview
+
+### Home
+![Home](assets/home.png)
+
+### Features
+![Features](assets/features.png)
+
+### Footer
+![Footer](assets/footer.png)
+
+---
 
 ## 🌐 Live Demo
 
-🔗 https://snapclass-ai.vercel.app](https://snapclass-landing-page-bay-one.vercel.app
+🔗 https://snapclass-landing-page-bay-one.vercel.app
+
+---
 
 ## ✨ Features
 
-- Responsive design
-- Modern UI
-- Flask backend
-- Fast and lightweight
-- Deployed on Vercel
+- 🎨 Responsive Design
+- ⚡ Modern UI
+- 🐍 Flask Backend
+- 🚀 Fast & Lightweight
+- ☁️ Deployed on Vercel
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -23,10 +40,13 @@ A modern and responsive landing page for **SnapClass AI**, showcasing the platfo
 - JavaScript
 - Vercel
 
+---
+
 ## 📂 Project Structure
 
-```
+```text
 snapclass-landing_page/
+├── assets/
 ├── static/
 ├── templates/
 ├── app.py
@@ -34,6 +54,8 @@ snapclass-landing_page/
 ├── vercel.json
 └── README.md
 ```
+
+---
 
 ## ⚙️ Run Locally
 
@@ -55,12 +77,14 @@ python app.py
 
 Open **http://127.0.0.1:5000** in your browser.
 
+---
+
 ## 👨‍💻 Author
 
 **Riyanshu Kandwal**
 
 - GitHub: https://github.com/Riyanshu-07
-- LinkedIn: www.linkedin.com/in/riyanshu-kandwal-555433309
+- LinkedIn: https://www.linkedin.com/in/riyanshu-kandwal-555433309
 
 ---
 
